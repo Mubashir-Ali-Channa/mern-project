@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-sand-50 text-slate-800 antialiased transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+}
+
+@layer components {
+  .app-container {
+    @apply mx-auto w-full max-w-[1480px] px-6;
+  }
+
+  .card {
+    @apply rounded-2xl border border-slate-200/70 bg-white/95 p-4 shadow-card transition-all duration-300 hover:-translate-y-0.5 dark:border-slate-800/70 dark:bg-slate-900/90;
+  }
+
+  .btn-primary {
+    @apply rounded-xl bg-brand-600 px-4 py-2 font-medium text-white transition duration-300 hover:bg-brand-700 hover:shadow-glow;
+  }
+
+  .btn-secondary {
+    @apply rounded-xl border border-slate-300 px-4 py-2 font-medium transition duration-300 hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 outline-none transition duration-300 focus:border-brand-500 dark:border-slate-700 dark:bg-slate-900;
+  }
+
+  .section-shell {
+    @apply w-full py-14;
+  }
+
+  .glass-nav {
+    @apply border-b border-white/20 bg-white/35 backdrop-blur-xl shadow-lg dark:border-slate-800/40 dark:bg-slate-950/35;
+  }
+}

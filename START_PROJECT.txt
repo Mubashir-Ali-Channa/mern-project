@@ -1,0 +1,26 @@
+STARTING THE PROJECT
+
+1. Open terminal in project folder
+
+
+2. Install dependencies (first time only, or after pull)
+
+npm install
+npm run install-all
+
+3. Start full project (backend + frontend in one terminal)
+
+npm run dev
+
+4. Open the app
+
+Frontend: http://localhost:5173
+Backend API: http://localhost:5000/api/health
+
+Note:
+- If port 5000 is already busy, backend will auto-switch to 5001 (or next free port).
+- The frontend will automatically connect to the selected backend port when using `npm run dev`.
+
+5. If old/stuck ports need cleanup
+
+npm run fix-ports
